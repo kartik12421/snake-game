@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Snake Game</h1>
+    <div class="game-container">
+        <div class="dashboard">
+            <h2>Dashboard</h2>
+            <div class="score-card">
+                <p>Score: <span id="current-score">0</span></p>
+                <p>High Score: <span id="high-score">0</span></p>
+                <p>Games Played: <span id="games-played">0</span></p>
+            </div>
+            <div class="game-modes">
+                <h3>Select Mode:</h3>
+                <button id="classic-mode">Classic</button>
+                <button id="no-walls-mode">No Walls</button>
+                <button id="obstacles-mode">Obstacles</button>
+            </div>
+             <p class="start-text">Press any arrow key or WASD to start.</p>
+        </div>
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+    </div>
+    <script src="script.js"></script>
+
+    <div id="gameOverModal" class="modal">
+        <div class="modal-content">
+            <h2>Game Over!</h2>
+            <p>Your Score: <span id="modal-current-score">0</span></p>
+            <p>Time Taken: <span id="modal-time-taken">0s</span></p>
+            <p>High Score: <span id="modal-high-score">0</span></p>
+            <button id="restartButton">Play Again</button>
+        </div>
+    </div>
+</body>
+</html>
